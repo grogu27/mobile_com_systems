@@ -1,65 +1,144 @@
-x: 0 1 1 0
-Период сихропоследовательности: 15
-1) Register returned to initial state at step 10
-2) Register returned to initial state at step 25
-3) Register returned to initial state at step 40
-4) Register returned to initial state at step 55
-5) Register returned to initial state at step 70
-6) Register returned to initial state at step 85
-7) Register returned to initial state at step 100
-8) Register returned to initial state at step 115
-9) Register returned to initial state at step 130
-10) Register returned to initial state at step 145
-11) Register returned to initial state at step 160
-12) Register returned to initial state at step 175
-13) Register returned to initial state at step 190
-14) Register returned to initial state at step 205
-15) Register returned to initial state at step 220
-16) Register returned to initial state at step 235
-17) Register returned to initial state at step 250
-18) Register returned to initial state at step 265
-19) Register returned to initial state at step 280
-0 1 1 0 1 0 1 1 1 1 0 0 0 1 0 
-0 1 1 0 1 0 1 1 1 1 0 0 0 1 0 
-0 1 1 0 1 0 1 1 1 1 0 0 0 1 0 
-0 1 1 0 1 0 1 1 1 1 0 0 0 1 0 
-0 1 1 0 1 0 1 1 1 1 0 0 0 1 0 
-0 1 1 0 1 0 1 1 1 1 0 0 0 1 0 
-0 1 1 0 1 0 1 1 1 1 0 0 0 1 0 
-0 1 1 0 1 0 1 1 1 1 0 0 0 1 0 
-0 1 1 0 1 0 1 1 1 1 0 0 0 1 0 
-0 1 1 0 1 0 1 1 1 1 0 0 0 1 0 
-0 1 1 0 1 0 1 1 1 1 0 0 0 1 0 
-0 1 1 0 1 0 1 1 1 1 0 0 0 1 0 
-0 1 1 0 1 0 1 1 1 1 0 0 0 1 0 
-0 1 1 0 1 0 1 1 1 1 0 0 0 1 0 
-0 1 1 0 1 0 1 1 1 1 0 0 0 1 0 
-0 1 1 0 1 0 1 1 1 1 0 0 0 1 0 
-0 1 1 0 1 0 1 1 1 1 0 0 0 1 0 
-0 1 1 0 1 0 1 1 1 1 0 0 0 1 0 
-0 1 1 0 1 0 1 1 1 1 0 0 0 1 0 
+x: 0 1 1 1 0
+y: 1 0 1 0 1
+x period at step 31
+y period at step 31
+1) Registers returned to initial state at step 31
+x period at step 62
+y period at step 62
+2) Registers returned to initial state at step 62
+x period at step 93
+y period at step 93
+3) Registers returned to initial state at step 93
+x period at step 124
+y period at step 124
+4) Registers returned to initial state at step 124
+x period at step 155
+y period at step 155
+5) Registers returned to initial state at step 155
+x period at step 186
+y period at step 186
+6) Registers returned to initial state at step 186
+x period at step 217
+y period at step 217
+7) Registers returned to initial state at step 217
+x period at step 248
+y period at step 248
+8) Registers returned to initial state at step 248
+x period at step 279
+y period at step 279
+9) Registers returned to initial state at step 279
+x period at step 310
+y period at step 310
+10) Registers returned to initial state at step 310
+x period at step 341
+y period at step 341
+11) Registers returned to initial state at step 341
+x period at step 372
+y period at step 372
+12) Registers returned to initial state at step 372
+x period at step 403
+y period at step 403
+13) Registers returned to initial state at step 403
+x period at step 434
+y period at step 434
+14) Registers returned to initial state at step 434
+x period at step 465
+y period at step 465
+15) Registers returned to initial state at step 465
+x period at step 496
+y period at step 496
+16) Registers returned to initial state at step 496
+x period at step 527
+y period at step 527
+17) Registers returned to initial state at step 527
+x period at step 558
+y period at step 558
+18) Registers returned to initial state at step 558
+x period at step 589
+y period at step 589
+19) Registers returned to initial state at step 589
+x period at step 620
+y period at step 620
+20) Registers returned to initial state at step 620
+x period at step 651
+y period at step 651
+21) Registers returned to initial state at step 651
+x period at step 682
+y period at step 682
+22) Registers returned to initial state at step 682
+x period at step 713
+y period at step 713
+23) Registers returned to initial state at step 713
+x period at step 744
+y period at step 744
+24) Registers returned to initial state at step 744
+x period at step 775
+y period at step 775
+25) Registers returned to initial state at step 775
+1101111011010001111110100000000
+1101111011010001111110100000000
+1101111011010001111110100000000
+1101111011010001111110100000000
+1101111011010001111110100000000
+1101111011010001111110100000000
+1101111011010001111110100000000
+1101111011010001111110100000000
+1101111011010001111110100000000
+1101111011010001111110100000000
+1101111011010001111110100000000
+1101111011010001111110100000000
+1101111011010001111110100000000
+1101111011010001111110100000000
+1101111011010001111110100000000
+1101111011010001111110100000000
+1101111011010001111110100000000
+1101111011010001111110100000000
+1101111011010001111110100000000
+1101111011010001111110100000000
+1101111011010001111110100000000
+1101111011010001111110100000000
+1101111011010001111110100000000
+1101111011010001111110100000000
+1101111011010001111110100000000
 
 ======================checker===============
-Period: 15
-Количество единиц: 8	Количество нулей: 7
-Количество циклов с длинной 1: 5
-Количество циклов с длинной 2: 1
+Period: 31
+Количество единиц: 16	Количество нулей: 15
+Количество циклов: 12
+Количество циклов с длинной 1: 6
+Количество циклов с длинной 2: 2
 Количество циклов с длинной 3: 1
 Количество циклов с длинной 4: 1
 Количество циклов с длинной 5: 0
 Сдвиг 0: 1.000000
-Сдвиг 1: -0.066667
-Сдвиг 2: -0.066667
-Сдвиг 3: -0.066667
-Сдвиг 4: -0.066667
-Сдвиг 5: -0.066667
-Сдвиг 6: -0.066667
-Сдвиг 7: -0.066667
-Сдвиг 8: -0.066667
-Сдвиг 9: -0.066667
-Сдвиг 10: -0.066667
-Сдвиг 11: -0.066667
-Сдвиг 12: -0.066667
-Сдвиг 13: -0.066667
-Сдвиг 14: -0.066667
+Сдвиг 1: 0.225806
+Сдвиг 2: 0.225806
+Сдвиг 3: 0.225806
+Сдвиг 4: -0.032258
+Сдвиг 5: -0.032258
+Сдвиг 6: -0.290323
+Сдвиг 7: -0.290323
+Сдвиг 8: -0.290323
+Сдвиг 9: -0.290323
+Сдвиг 10: -0.290323
+Сдвиг 11: -0.032258
+Сдвиг 12: -0.032258
+Сдвиг 13: -0.032258
+Сдвиг 14: 0.225806
+Сдвиг 15: 0.225806
+Сдвиг 16: 0.225806
+Сдвиг 17: 0.225806
+Сдвиг 18: -0.032258
+Сдвиг 19: -0.032258
+Сдвиг 20: -0.032258
+Сдвиг 21: -0.290323
+Сдвиг 22: -0.290323
+Сдвиг 23: -0.290323
+Сдвиг 24: -0.290323
+Сдвиг 25: -0.290323
+Сдвиг 26: -0.032258
+Сдвиг 27: -0.032258
+Сдвиг 28: 0.225806
+Сдвиг 29: 0.225806
+Сдвиг 30: 0.225806
 Последовательность соответсвует свойствам: 1: 1	 2: 1	 3: 1
